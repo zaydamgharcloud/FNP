@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "fenetres-pvc",
+    "title": "Fenêtres PVC",
+    "category": "Fenêtres",
+    "shortDescription": "Fenêtres PVC sur mesure, isolation thermique et phonique, sécurité renforcée.",
+    "description": "Nos fenêtres PVC sont fabriquées sur mesure pour chaque ouverture. Profilés multi-chambres, vitrage performant et quincaillerie certifiée : un confort durable, un entretien simple et une esthétique soignée, du blanc classique aux teintes contemporaines.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1505691938895-1758d7afbff6?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Double ou triple vitrage et profilés performants pour limiter les déperditions." },
+      { "title": "Isolation phonique", "text": "Vitrages acoustiques pour un intérieur plus calme, même en ville." },
+      { "title": "Sécurité", "text": "Paumelles, points de fermeture et vitrage feuilleté selon le niveau souhaité." }
+    ],
+    "models": [
+      { "title": "Oscillo-battant", "text": "Aération sécurisée et ouverture totale selon vos usages." },
+      { "title": "Coulissant", "text": "Gain de place et grandes ouvertures vers l’extérieur." },
+      { "title": "Fixe / à soufflet", "text": "Apport de lumière ou ventilation ciblée." }
+    ],
+    "colors": ["Blanc", "Gris anthracite", "Noir", "Chêne doré", "Gris clair"]
+  },
+  {
+    "slug": "portes-entree",
+    "title": "Portes d'entrée",
+    "category": "Portes",
+    "shortDescription": "Portes d'entrée isolantes, sécurisées et personnalisables.",
+    "description": "La porte d'entrée est la signature de votre maison. Nous proposons des modèles PVC, aluminium ou mixtes, avec isolation thermique, serrures multipoints et un large choix de décors, vitrages et poignées.",
+    "image": "https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Panneaux isolants et joints périphériques pour un seuil confortable." },
+      { "title": "Isolation phonique", "text": "Réduction des bruits de palier, rue ou hall." },
+      { "title": "Sécurité", "text": "Serrure 5 points, cylindre de sécurité et paumelles anti-dégondage." }
+    ],
+    "models": [
+      { "title": "Plein panneau", "text": "Intimité maximale, décors contemporains ou classiques." },
+      { "title": "Semi-vitrée", "text": "Lumière naturelle sans exposer l’intérieur." },
+      { "title": "Vitrée", "text": "Accueil lumineux pour halls et maisons contemporaines." }
+    ],
+    "colors": ["Blanc", "Gris anthracite", "Noir", "Rouge bordeaux", "Chêne"]
+  },
+  {
+    "slug": "volets-roulants",
+    "title": "Volets roulants",
+    "category": "Volets",
+    "shortDescription": "Volets roulants manuels ou motorisés, isolation et occultation.",
+    "description": "Les volets roulants protègent du soleil, du bruit et des regards. Installation en rénovation ou en neuf, lames PVC ou aluminium, motorisation filaire ou radio, et options de sécurité.",
+    "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdbc?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdbc?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Lame d’air et tablier isolant pour l’été comme l’hiver." },
+      { "title": "Isolation phonique", "text": "Atténuation des bruits extérieurs une fois le tablier baissé." },
+      { "title": "Sécurité", "text": "Lames renforcées et verrouillage automatique selon les gammes." }
+    ],
+    "models": [
+      { "title": "Manuel", "text": "Sangle ou manivelle, solution économique et fiable." },
+      { "title": "Motorisé", "text": "Confort au quotidien, compatible domotique." },
+      { "title": "Rénovation", "text": "Coffre intérieur ou extérieur sans lourds travaux de maçonnerie." }
+    ],
+    "colors": ["Blanc", "Gris", "Beige", "Anthracite"]
+  },
+  {
+    "slug": "volets-battants",
+    "title": "Volets battants",
+    "category": "Volets",
+    "shortDescription": "Volets battants PVC ou aluminium, charme et protection.",
+    "description": "Les volets battants allient tradition et performance. Persiennes, barres et écharpes ou lames pleines : nous adaptons le style à votre façade, avec option motorisation.",
+    "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Barrière supplémentaire contre le froid et la chaleur." },
+      { "title": "Isolation phonique", "text": "Occultation complète et atténuation des nuisances." },
+      { "title": "Sécurité", "text": "Gonds, espagnolettes et options anti-effraction." }
+    ],
+    "models": [
+      { "title": "Persiennes", "text": "Ventilation et lumière filtrée." },
+      { "title": "Plein", "text": "Occultation totale et look contemporain." },
+      { "title": "Motorisés", "text": "Ouverture groupée depuis l’intérieur." }
+    ],
+    "colors": ["Blanc", "Vert", "Bleu gris", "Anthracite", "Bois"]
+  },
+  {
+    "slug": "volets-motorises",
+    "title": "Volets motorisés",
+    "category": "Volets",
+    "shortDescription": "Motorisation radio ou filaire pour volets roulants et battants.",
+    "description": "Automatisez vos volets existants ou neufs : télécommande, horloge solaire, box domotique. Un geste pour le confort, la sécurité apparente et les économies d’énergie.",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Fermeture programmée le soir et ouverture au lever du soleil." },
+      { "title": "Isolation phonique", "text": "Occultation simple, même en hauteur." },
+      { "title": "Sécurité", "text": "Simulation de présence et fermeture centralisée." }
+    ],
+    "models": [
+      { "title": "Filaire", "text": "Interrupteur mural, robuste et simple." },
+      { "title": "Radio", "text": "Télécommande, sans tranchée dans les murs." },
+      { "title": "Connecté", "text": "Pilotage smartphone et scénarios." }
+    ],
+    "colors": ["Blanc", "Gris", "Anthracite"]
+  },
+  {
+    "slug": "moustiquaires",
+    "title": "Moustiquaires",
+    "category": "Moustiquaires",
+    "shortDescription": "Fixes, enroulables ou plissées : aérez sans les insectes.",
+    "description": "Profitez de l’air libre sans moustiques. Cadres discrets, toiles résistantes, solutions pour fenêtres, portes-fenêtres et baies. Fabrication aux dimensions exactes.",
+    "image": "https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Aération naturelle, moins de climatisation." },
+      { "title": "Isolation phonique", "text": "Toile légère, cadre affleurant, visibilité préservée." },
+      { "title": "Sécurité", "text": "Fixations soignées, usage quotidien sans effort." }
+    ],
+    "models": [
+      { "title": "Fixes", "text": "Idéales pour les fenêtres peu ouvertes." },
+      { "title": "Enroulables", "text": "Disparaissent dans le coffre hors saison." },
+      { "title": "Plissées", "text": "Parfaites pour les grandes baies et portes." }
+    ],
+    "colors": ["Blanc", "Gris", "Anthracite", "Brun"]
+  },
+  {
+    "slug": "baies-vitrees",
+    "title": "Baies vitrées",
+    "category": "Fenêtres",
+    "shortDescription": "Grandes ouvertures coulissantes, lumière et confort.",
+    "description": "Les baies vitrées transforment le rapport à l’extérieur. Coulissants 2, 3 ou 4 vantaux, seuils PMR, vitrages haute performance et coloris coordonnés à vos fenêtres.",
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Vitrages à contrôle solaire et rupture de pont thermique." },
+      { "title": "Isolation phonique", "text": "Assemblages adaptés aux façades exposées." },
+      { "title": "Sécurité", "text": "Vitrage feuilleté et crochets multipoints." }
+    ],
+    "models": [
+      { "title": "Coulissant classique", "text": "Deux ou trois rails selon la largeur." },
+      { "title": "À galandage", "text": "Les vantaux disparaissent dans le mur." },
+      { "title": "Fixe panoramique", "text": "Vue dégagée, ventilation par ouvrant séparé." }
+    ],
+    "colors": ["Blanc", "Gris anthracite", "Noir", "Bicolore"]
+  },
+  {
+    "slug": "portes-garage",
+    "title": "Portes de garage",
+    "category": "Garage",
+    "shortDescription": "Sectionnelles, basculantes ou motorisées, isolées et sûres.",
+    "description": "Nous installons des portes de garage adaptées à votre ouverture, plafond et usages. Isolation, motorisation, portillon et finitions assorties à la façade.",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "advantages": [
+      { "title": "Isolation thermique", "text": "Panneaux sandwich pour un garage plus confortable." },
+      { "title": "Isolation phonique", "text": "Fermeture douce, moins de résonance." },
+      { "title": "Sécurité", "text": "Détection d’obstacle, verrouillage et code d’accès." }
+    ],
+    "models": [
+      { "title": "Sectionnelle", "text": "S’ouvre au plafond, gain de place devant le garage." },
+      { "title": "Basculante", "text": "Solution éprouvée, manuelle ou motorisée." },
+      { "title": "Motorisée", "text": "Télécommande, clavier à code, éclairage intégré." }
+    ],
+    "colors": ["Blanc", "Gris", "Anthracite", "Imitation bois"]
+  }
+]
