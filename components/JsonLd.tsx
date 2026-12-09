@@ -11,7 +11,7 @@ export function JsonLd() {
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address,
-      addressCountry: "FR",
+      addressCountry: "IT",
     },
     areaServed: site.zone,
     url: site.url,

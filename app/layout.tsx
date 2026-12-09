@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { LanguageProvider } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -29,6 +30,9 @@ export const metadata: Metadata = {
     "portes de garage",
     "installation menuiserie",
     "devis gratuit",
+    "infissi",
+    "finestre",
+    "ZAHIR INFISSI",
   ],
   openGraph: {
     title: site.name,
@@ -37,18 +41,20 @@ export const metadata: Metadata = {
     type: "website",
   },
   robots: { index: true, follow: true },
-  icons: { icon: "/logo.svg" },
+  icons: { icon: "/logo.png" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr">
       <body className={`${outfit.variable} font-sans`}>
-        <JsonLd />
-        <Header />
-        <main>{children}</main>
-        <Footer />
-        <WhatsAppButton />
+        <LanguageProvider>
+          <JsonLd />
+          <Header />
+          <main>{children}</main>
+          <Footer />
+          <WhatsAppButton />
+        </LanguageProvider>
       </body>
     </html>
   );

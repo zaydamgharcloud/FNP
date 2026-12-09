@@ -4,19 +4,39 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { nav, site } from "@/lib/site";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { useI18n } from "@/lib/i18n";
+import { site } from "@/lib/site";
 
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const { t } = useI18n();
+
+  const nav = [
+    { href: "/", label: t.nav.home },
+    { href: "/produits", label: t.nav.products },
+    { href: "/services", label: t.nav.services },
+    { href: "/realisations", label: t.nav.realizations },
+    { href: "/a-propos", label: t.nav.about },
+    { href: "/faq", label: t.nav.faq },
+    { href: "/contact", label: t.nav.contact },
+  ];
 
   return (
     <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/95 backdrop-blur">
       <div className="container-site flex h-20 items-center justify-between gap-4">
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
-          <Image src="/logo.svg" alt={site.name} width={220} height={56} priority />
+          <Image
+            src="/logo.png"
+            alt={site.name}
+            width={220}
+            height={184}
+            priority
+            className="h-16 w-auto max-w-none object-contain"
+          />
         </Link>
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav className="hidden items-center gap-5 lg:flex">
           {nav.map((item) => {
             const active = pathname === item.href;
             return (
@@ -31,18 +51,22 @@ export function Header() {
               </Link>
             );
           })}
+          <LanguageSwitcher />
           <Link href="/devis" className="btn-primary py-2.5">
-            Demander un devis
+            {t.nav.quote}
           </Link>
         </nav>
-        <button
-          type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-brand-blue lg:hidden"
-          aria-label="Menu"
-          onClick={() => setOpen((v) => !v)}
-        >
-          <span className="text-lg">{open ? "✕" : "☰"}</span>
-        </button>
+        <div className="flex items-center gap-2 lg:hidden">
+          <LanguageSwitcher />
+          <button
+            type="button"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-brand-blue"
+            aria-label={t.common.menu}
+            onClick={() => setOpen((v) => !v)}
+          >
+            <span className="text-lg">{open ? "✕" : "☰"}</span>
+          </button>
+        </div>
       </div>
       {open && (
         <div className="border-t border-gray-100 bg-white lg:hidden">
@@ -58,7 +82,7 @@ export function Header() {
               </Link>
             ))}
             <Link href="/devis" className="btn-primary" onClick={() => setOpen(false)}>
-              Demander un devis
+              {t.nav.quote}
             </Link>
           </nav>
         </div>
