@@ -33,7 +33,7 @@ export function Footer() {
             alt={site.name}
             width={220}
             height={184}
-            className="h-24 w-auto object-contain"
+            className="h-28 w-auto object-contain"
           />
           <p className="mt-4 text-sm leading-relaxed text-brand-grey">{t.site.description}</p>
         </div>

@@ -25,7 +25,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/95 backdrop-blur">
-      <div className="container-site flex h-20 items-center justify-between gap-4">
+      <div className="container-site flex h-24 items-center justify-between gap-4">
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
           <Image
             src="/logo.png"
@@ -33,7 +33,7 @@ export function Header() {
             width={220}
             height={184}
             priority
-            className="h-16 w-auto max-w-none object-contain"
+            className="h-20 w-auto max-w-none object-contain"
           />
         </Link>
         <nav className="hidden items-center gap-5 lg:flex">
