@@ -260,24 +260,301 @@ const testimonialsIt: Testimonial[] = [
   { name: "Nadia R.", city: "Écully", text: "Finestre perfettamente a tenuta, finiture impeccabili.", rating: 5 },
 ];
 
+const productsAr: Record<string, ProductCopy> = {
+  "fenetres-pvc": {
+    title: "نوافذ PVC",
+    category: "نوافذ",
+    shortDescription: "نوافذ PVC حسب المقاس، عزل حراري وصوتي، وأمان معزز.",
+    description:
+      "تُصنع نوافذنا من PVC حسب المقاس لكل فتحة. بروفيلات متعددة الغرف، زجاج عالي الأداء ومفصلات معتمدة: راحة دائمة، صيانة سهلة وتشطيب أنيق من الأبيض الكلاسيكي إلى الألوان العصرية.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "زجاج مزدوج أو ثلاثي وبروفيلات عالية الكفاءة للحد من فقدان الحرارة.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "زجاج عازل للصوت لهدوء أكبر داخل المنزل حتى في وسط المدينة.",
+      },
+      {
+        title: "الأمان",
+        text: "مفصلات ونقاط إغلاق وزجاج مصفح حسب مستوى الحماية المطلوب.",
+      },
+    ],
+    models: [
+      { title: "فتح مائل / قلاب", text: "تهوية آمنة وفتح كامل حسب الحاجة." },
+      { title: "منزلق", text: "توفير للمساحة وفتحات واسعة نحو الخارج." },
+      { title: "ثابت / محوري", text: "إضاءة طبيعية أو تهوية موجهة." },
+    ],
+    colors: ["أبيض", "رمادي أنثراسيت", "أسود", "بلوط ذهبي", "رمادي فاتح"],
+  },
+  "portes-entree": {
+    title: "أبواب المدخل",
+    category: "أبواب",
+    shortDescription: "أبواب مدخل عازلة وآمنة وقابلة للتخصيص.",
+    description:
+      "باب المدخل هو واجهة منزلك. نوفر موديلات من PVC أو الألمنيوم أو مختلطة، مع عزل حراري وأقفال متعددة النقاط وتشكيلة واسعة من التصاميم والزجاج والمقابض.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "ألواح عازلة وحشوات محيطية لمدخل مريح ومغلق بإحكام.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "تقليل ضوضاء الدرج والشارع والمدخل.",
+      },
+      {
+        title: "الأمان",
+        text: "قفل من 5 نقاط، أسطوانة أمان ومفصلات مقاومة للخلع.",
+      },
+    ],
+    models: [
+      { title: "لوح كامل", text: "خصوصية قصوى وتصاميم عصرية أو كلاسيكية." },
+      { title: "نصف زجاجي", text: "إضاءة طبيعية دون كشف الداخل." },
+      { title: "زجاجي", text: "استقبال مشرق للمداخل والمنازل الحديثة." },
+    ],
+    colors: ["أبيض", "رمادي أنثراسيت", "أسود", "أحمر بوردو", "خشب البلوط"],
+  },
+  "volets-roulants": {
+    title: "مصراع دوار",
+    category: "مصاريع",
+    shortDescription: "مصاريع دوارة يدوية أو كهربائية، عزل وتعتيم.",
+    description:
+      "تحمي المصاريع الدوارة من الشمس والضوضاء والتطفل. تركيب في التجديد أو البناء الجديد، شرائح PVC أو ألمنيوم، تشغيل سلكي أو لاسلكي مع خيارات أمان.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "طبقة هواء وستارة عازلة لصيف أكثر برودة وشتاء أكثر دفئاً.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "تخفيف الضجيج الخارجي عند إغلاق المصراع.",
+      },
+      {
+        title: "الأمان",
+        text: "شرائح مقواة وقفل أوتوماتيكي حسب الفئة.",
+      },
+    ],
+    models: [
+      { title: "يدوي", text: "حزام أو ذراع، حل اقتصادي وموثوق." },
+      { title: "كهربائي", text: "راحة يومية ومتوافق مع المنزل الذكي." },
+      { title: "للتجديد", text: "صندوق داخلي أو خارجي دون أعمال بناء كبيرة." },
+    ],
+    colors: ["أبيض", "رمادي", "بيج", "أنثراسيت"],
+  },
+  "volets-battants": {
+    title: "مصراع مفصلي",
+    category: "مصاريع",
+    shortDescription: "مصاريع مفصلية من PVC أو الألمنيوم، أناقة وحماية.",
+    description:
+      "تجمع المصاريع المفصلية بين الطابع التقليدي والأداء الحديث. شرائح مفتوحة أو مغلقة بالكامل: نكيّف التصميم مع واجهة منزلك مع خيار التشغيل الكهربائي.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "حاجز إضافي ضد البرد والحرارة.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "تعتيم كامل وتخفيف للضوضاء.",
+      },
+      {
+        title: "الأمان",
+        text: "مفصلات وأقفال وخيارات مقاومة للاقتحام.",
+      },
+    ],
+    models: [
+      { title: "بشرائح", text: "تهوية وإضاءة مفلترة." },
+      { title: "مغلق بالكامل", text: "تعتيم تام ومظهر عصري." },
+      { title: "كهربائي", text: "فتح جماعي من داخل المنزل." },
+    ],
+    colors: ["أبيض", "أخضر", "أزرق رمادي", "أنثراسيت", "خشبي"],
+  },
+  "volets-motorises": {
+    title: "مصاريع كهربائية",
+    category: "مصاريع",
+    shortDescription: "تحكم لاسلكي أو سلكي للمصاريع الدوارة والمفصلية.",
+    description:
+      "حوّل مصاريعك الحالية أو الجديدة إلى أوتوماتيكية: جهاز تحكم عن بُعد، مؤقت شمسي، أو ربط بالمنزل الذكي. لمسة واحدة للراحة والأمان وتوفير الطاقة.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "إغلاق مبرمج مساءً وفتح عند الفجر.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "تعتيم سهل حتى للنوافذ المرتفعة.",
+      },
+      {
+        title: "الأمان",
+        text: "محاكاة التواجد في المنزل وإغلاق مركزي.",
+      },
+    ],
+    models: [
+      { title: "سلكي", text: "مفتاح جداري متين وبسيط." },
+      { title: "لاسلكي", text: "جهاز تحكم عن بُعد دون تكسير الجدران." },
+      { title: "متصل بالهاتف", text: "تحكم عبر الهاتف الذكي وسيناريوهات تلقائية." },
+    ],
+    colors: ["أبيض", "رمادي", "أنثراسيت"],
+  },
+  moustiquaires: {
+    title: "شبك البعوض",
+    category: "شبك البعوض",
+    shortDescription: "ثابت أو قابل للطي أو بليسيه: تهوية دون حشرات.",
+    description:
+      "استمتع بالهواء النقي دون بعوض. إطارات أنيقة، شبك متين، وحلول للنوافذ والأبواب الزجاجية والواجهات. تصنيع بالمقاسات الدقيقة.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "تهوية طبيعية وتقليل الاعتماد على التكييف.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "شبك خفيف وإطار مدمج يحافظ على وضوح الرؤية.",
+      },
+      {
+        title: "الأمان",
+        text: "تثبيت محكم واستخدام يومي سلس دون جهد.",
+      },
+    ],
+    models: [
+      { title: "ثابت", text: "مثالي للنوافذ قليلة الفتح." },
+      { title: "قابل لللف", text: "يختفي داخل الصندوق خارج الموسم." },
+      { title: "بليسيه", text: "مثالي للواجهات الزجاجية والأبواب الكبيرة." },
+    ],
+    colors: ["أبيض", "رمادي", "أنثراسيت", "بني"],
+  },
+  "baies-vitrees": {
+    title: "واجهات زجاجية",
+    category: "نوافذ",
+    shortDescription: "فتحات منزلقة واسعة، إضاءة وراحة.",
+    description:
+      "تغيّر الواجهات الزجاجية علاقة منزلك بالخارج. منزلقة بـ 2 أو 3 أو 4 ضلف، عتبات مريحة، زجاج عالي الكفاءة وألوان متناسقة مع النوافذ.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "زجاج عازل للشمس وفاصل حراري.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "تركيب مناسب للواجهات المعرضة للضوضاء.",
+      },
+      {
+        title: "الأمان",
+        text: "زجاج مصفح وأقفال متعددة النقاط.",
+      },
+    ],
+    models: [
+      { title: "انزلاق كلاسيكي", text: "مساران أو ثلاثة حسب العرض." },
+      { title: "مخفي داخل الجدار", text: "تختفي الضلف داخل الجدار لفتح كامل." },
+      { title: "بانورامي ثابت", text: "إطلالة مفتوحة مع تهوية بضلفة منفصلة." },
+    ],
+    colors: ["أبيض", "رمادي أنثراسيت", "أسود", "ثنائي اللون"],
+  },
+  "portes-garage": {
+    title: "أبواب المرآب",
+    category: "مرآب",
+    shortDescription: "مقطعية أو قلاب أو كهربائية، معزولة وآمنة.",
+    description:
+      "نركب أبواب مرآب مناسبة للفتحة والسقف والاستخدام. عزل حراري، تشغيل كهربائي، باب خدمة مدمج وتشطيبات متناسقة مع الواجهة.",
+    advantages: [
+      {
+        title: "عزل حراري",
+        text: "ألواح ساندويتش لمرآب أكثر راحة.",
+      },
+      {
+        title: "عزل صوتي",
+        text: "إغلاق سلس وهادئ دون اهتزاز.",
+      },
+      {
+        title: "الأمان",
+        text: "حساس عوائق، قفل محكم ورمز دخول.",
+      },
+    ],
+    models: [
+      { title: "مقطعي", text: "يفتح نحو السقف ويوفر المساحة أمام المرآب." },
+      { title: "قلاب", text: "حل عملي ومجرب، يدوي أو كهربائي." },
+      { title: "كهربائي", text: "جهاز تحكم، لوحة مفاتيح وإضاءة مدمجة." },
+    ],
+    colors: ["أبيض", "رمادي", "أنثراسيت", "مظهر خشبي"],
+  },
+};
+
+const faqAr: FaqItem[] = [
+  {
+    q: "هل تقدمون عرض سعر مجاني؟",
+    a: "نعم. بعد التواصل الأول، نزور المنزل لأخذ المقاسات وإعداد عرض سعر مفصل دون أي التزام.",
+  },
+  {
+    q: "هل المنتجات معتمدة بشهادة CE؟",
+    a: "نعم. جميع منتجاتنا مطابقة للمعايير الأوروبية (علامة CE) وتوفر العزل المطلوب في التجديد والبناء الجديد.",
+  },
+  {
+    q: "ما هي مدة التصنيع؟",
+    a: "في المتوسط من 3 إلى 6 أسابيع حسب المنتج والألوان والفترة. يتم تحديد الموعد الدقيق في عرض السعر.",
+  },
+  {
+    q: "هل تعملون أيضاً في الشقق السكنية؟",
+    a: "نعم، في المنازل والفيلات والشقق والمحلات التجارية. ننسق العمل ونحافظ على نظافة المكان لتقليل الإزعاج.",
+  },
+  {
+    q: "ما هو الضمان المقدم؟",
+    a: "ضمان المصنّع على النوافذ والأبواب وضمان على التركيب. وتبقى خدمة ما بعد البيع متاحة بعد التسليم.",
+  },
+  {
+    q: "هل يمكنكم استبدال النوافذ الخشبية القديمة؟",
+    a: "نعم. نقوم بفك النوافذ القديمة وتكييف الإطارات عند الحاجة والتخلص من المخلفات بعد الفحص أثناء المعاينة.",
+  },
+];
+
+const testimonialsAr: Testimonial[] = [
+  { name: "Claire M.", city: "Lyon 3e", text: "عمل متقن للغاية.", rating: 5 },
+  { name: "Karim B.", city: "Villeurbanne", text: "تركيب سريع واحترافي.", rating: 5 },
+  { name: "Anne-Sophie L.", city: "Caluire", text: "جودة ممتازة حقاً.", rating: 5 },
+  { name: "Julien P.", city: "Bron", text: "عرض سعر واضح، تركيب دقيق، وفريق ملتزم بالمواعيد.", rating: 5 },
+  { name: "Nadia R.", city: "Écully", text: "نوافذ محكمة الإغلاق وتشطيب رائع.", rating: 5 },
+];
+
+const productDictionaries: Partial<Record<Locale, Record<string, ProductCopy>>> = {
+  it: productsIt,
+  ar: productsAr,
+};
+
+const faqDictionaries: Partial<Record<Locale, FaqItem[]>> = {
+  it: faqIt,
+  ar: faqAr,
+};
+
+const testimonialDictionaries: Partial<Record<Locale, Testimonial[]>> = {
+  it: testimonialsIt,
+  ar: testimonialsAr,
+};
+
 export function localizeProduct(product: Product, locale: Locale): Product {
-  if (locale === "fr") return product;
-  const copy = productsIt[product.slug];
+  const copy = productDictionaries[locale]?.[product.slug];
   if (!copy) return product;
   return { ...product, ...copy };
 }
 
 export function localizeFaq(items: FaqItem[], locale: Locale): FaqItem[] {
-  if (locale === "fr") return items;
-  return items.map((item, i) => faqIt[i] ?? item);
+  const localized = faqDictionaries[locale];
+  if (!localized) return items;
+  return items.map((item, i) => localized[i] ?? item);
 }
 
 export function localizeTestimonials(items: Testimonial[], locale: Locale): Testimonial[] {
-  if (locale === "fr") return items;
-  return items.map((item, i) => testimonialsIt[i] ?? item);
+  const localized = testimonialDictionaries[locale];
+  if (!localized) return items;
+  return items.map((item, i) => localized[i] ?? item);
 }
 
 export const productGroups = {
+  it: [
+    { title: "Finestre PVC", slugs: ["fenetres-pvc", "baies-vitrees"] },
+    { title: "Porte d'ingresso", slugs: ["portes-entree"] },
+    { title: "Tapparelle", slugs: ["volets-roulants", "volets-battants", "volets-motorises"] },
+    { title: "Zanzariere", slugs: ["moustiquaires"] },
+    { title: "Porte garage", slugs: ["portes-garage"] },
+  ],
   fr: [
     { title: "Fenêtres PVC", slugs: ["fenetres-pvc", "baies-vitrees"] },
     { title: "Portes d'entrée", slugs: ["portes-entree"] },
@@ -285,11 +562,11 @@ export const productGroups = {
     { title: "Moustiquaires", slugs: ["moustiquaires"] },
     { title: "Portes de garage", slugs: ["portes-garage"] },
   ],
-  it: [
-    { title: "Finestre PVC", slugs: ["fenetres-pvc", "baies-vitrees"] },
-    { title: "Porte d'ingresso", slugs: ["portes-entree"] },
-    { title: "Tapparelle", slugs: ["volets-roulants", "volets-battants", "volets-motorises"] },
-    { title: "Zanzariere", slugs: ["moustiquaires"] },
-    { title: "Porte garage", slugs: ["portes-garage"] },
+  ar: [
+    { title: "نوافذ PVC", slugs: ["fenetres-pvc", "baies-vitrees"] },
+    { title: "أبواب المدخل", slugs: ["portes-entree"] },
+    { title: "مصاريع", slugs: ["volets-roulants", "volets-battants", "volets-motorises"] },
+    { title: "شبك البعوض", slugs: ["moustiquaires"] },
+    { title: "أبواب المرآب", slugs: ["portes-garage"] },
   ],
 } as const;

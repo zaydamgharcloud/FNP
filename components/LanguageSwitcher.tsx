@@ -4,8 +4,9 @@ import { useEffect, useRef, useState } from "react";
 import { useI18n, type Locale } from "@/lib/i18n";
 
 const options: { code: Locale; label: string; flag: string }[] = [
-  { code: "fr", label: "Français", flag: "🇫🇷" },
   { code: "it", label: "Italiano", flag: "🇮🇹" },
+  { code: "fr", label: "Français", flag: "🇫🇷" },
+  { code: "ar", label: "العربية", flag: "🇸🇦" },
 ];
 
 export function LanguageSwitcher() {
@@ -46,7 +47,7 @@ export function LanguageSwitcher() {
         <ul
           role="listbox"
           aria-label={t.common.language}
-          className="absolute right-0 z-50 mt-2 min-w-[9.5rem] overflow-hidden rounded-xl border border-gray-100 bg-white py-1 shadow-card"
+          className="absolute end-0 z-50 mt-2 min-w-[9.5rem] overflow-hidden rounded-xl border border-gray-100 bg-white py-1 shadow-card"
         >
           {options.map((option) => {
             const selected = option.code === locale;
@@ -54,7 +55,7 @@ export function LanguageSwitcher() {
               <li key={option.code} role="option" aria-selected={selected}>
                 <button
                   type="button"
-                  className={`flex w-full items-center gap-2 px-3 py-2 text-left text-sm transition hover:bg-brand-grey-light ${
+                  className={`flex w-full items-center gap-2 px-3 py-2 text-start text-sm transition hover:bg-brand-grey-light ${
                     selected ? "font-semibold text-brand-blue" : "text-brand-grey-dark"
                   }`}
                   onClick={() => {

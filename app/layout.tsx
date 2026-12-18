@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: site.name,
     description: site.description,
-    locale: "fr_FR",
+    locale: "it_IT",
     type: "website",
   },
   robots: { index: true, follow: true },
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr">
+    <html lang="it">
       <body className={`${outfit.variable} font-sans`}>
         <LanguageProvider>
           <JsonLd />

@@ -10,7 +10,7 @@ import {
   type ReactNode,
 } from "react";
 
-export type Locale = "fr" | "it";
+export type Locale = "it" | "fr" | "ar";
 
 type Dictionary = {
   nav: {
@@ -360,6 +360,133 @@ const dictionaries: Record<Locale, Dictionary> = {
       lead: "Le risposte più richieste, già prima del primo appuntamento.",
     },
   },
+  ar: {
+    nav: {
+      home: "الرئيسية",
+      products: "المنتجات",
+      services: "الخدمات",
+      realizations: "الأعمال",
+      about: "من نحن",
+      faq: "الأسئلة الشائعة",
+      contact: "اتصل بنا",
+      quote: "اطلب عرض سعر",
+    },
+    common: {
+      phone: "الهاتف",
+      address: "العنوان",
+      writeNow: "اكتب الآن",
+      seeGallery: "عرض المعرض ←",
+      allRights: "جميع الحقوق محفوظة.",
+      products: "المنتجات",
+      services: "الخدمات",
+      contact: "اتصل بنا",
+      menu: "القائمة",
+      language: "اللغة",
+    },
+    footer: {
+      installation: "التركيب",
+      repair: "الإصلاح",
+      warranty: "الضمان",
+      legal: "إشعارات قانونية",
+      privacy: "سياسة الخصوصية",
+      windows: "نوافذ PVC",
+      doors: "أبواب المدخل",
+      shutters: "مصراع دوار",
+      screens: "شبك البعوض",
+      garage: "أبواب المرآب",
+    },
+    home: {
+      eyebrow: "نوافذ PVC • أبواب • مصاريع • شبك البعوض",
+      title: "حلول مصممة خصيصاً لمنزلك",
+      subtitle: "تصنيع حسب المقاس — تركيب احترافي — منتجات معتمدة CE",
+      ctaQuote: "اطلب عرض سعر",
+      ctaProducts: "اكتشف منتجاتنا",
+      whyTitle: "لماذا تختارنا",
+      whyLead: "أربعة التزامات ملموسة، من الموعد الأول حتى خدمة ما بعد البيع.",
+      reasons: [
+        {
+          title: "تركيب احترافي",
+          text: "فنيون ذوو خبرة، موقع نظيف، والتزام بالمواعيد.",
+        },
+        {
+          title: "منتجات معتمدة CE",
+          text: "نجارة مطابقة للمعايير الأوروبية وأداء قابل للقياس.",
+        },
+        {
+          title: "ضمان الجودة",
+          text: "مواد مختارة بعناية وتشطيبات مراقبة.",
+        },
+        {
+          title: "خدمة ما بعد البيع",
+          text: "جهة اتصال واحدة تتابع معك بعد التسليم.",
+        },
+      ],
+      productsTitle: "منتجاتنا",
+      productsLead:
+        "نوافذ، أبواب، مصاريع، شبك البعوض، واجهات زجاجية وأبواب مرآب — كلها مصنوعة حسب المقاس.",
+      realizationsTitle: "أعمالنا",
+      realizationsLead: "منزل، شقة، فيلا — انقر لفتح الصورة بملء الشاشة.",
+      processTitle: "مراحل العمل",
+      processLead: "مسار بسيط وواضح من أول اتصال حتى المتابعة.",
+      steps: [
+        "التواصل الأول",
+        "معاينة وأخذ المقاسات",
+        "عرض سعر مجاني",
+        "التصنيع",
+        "التركيب",
+        "خدمة ما بعد البيع",
+      ],
+      testimonialsTitle: "آراء العملاء",
+      faqTitle: "الأسئلة الشائعة",
+      contactTitle: "تواصل سريع",
+      contactLead: "الهاتف، واتساب، العنوان — أو اطلب عرض سعر في ثوانٍ.",
+      quoteFormTitle: "نموذج طلب عرض سعر",
+    },
+    form: {
+      name: "الاسم",
+      phone: "الهاتف",
+      email: "البريد الإلكتروني",
+      city: "المدينة",
+      product: "المنتج المطلوب",
+      message: "الرسالة",
+      send: "إرسال",
+      sending: "جارٍ الإرسال…",
+      success: "شكراً لك. سنتواصل معك في أقرب وقت.",
+      error: "حدث خطأ. يرجى المحاولة مرة أخرى أو الاتصال بنا.",
+      products: [
+        "نوافذ PVC",
+        "أبواب المدخل",
+        "مصراع دوار",
+        "مصراع مفصلي",
+        "شبك البعوض",
+        "واجهات زجاجية",
+        "أبواب المرآب",
+        "أخرى",
+      ],
+    },
+    whatsapp: "مرحباً، أود الحصول على عرض سعر.",
+    site: {
+      name: "ZAHIR INFISSI",
+      tagline: "حلول مصممة خصيصاً لمنزلك",
+      description:
+        "تصنيع وتركيب نوافذ PVC، أبواب المدخل، المصاريع، شبك البعوض، الواجهات الزجاجية وأبواب المرآب. منتجات معتمدة CE وتركيب احترافي.",
+    },
+    product: {
+      learnMore: "اعرف المزيد ←",
+      models: "موديلات مختلفة",
+      colors: "الألوان",
+      gallery: "معرض الصور",
+      quoteForProduct: "اطلب عرض سعر لهذا المنتج",
+    },
+    productsPage: {
+      title: "منتجاتنا",
+      lead: "جميع الفئات مصنوعة حسب المقاس ومركبة من طرف فرقنا.",
+    },
+    faqPage: {
+      title: "الأسئلة الشائعة",
+      lead: "أكثر الأسئلة شيوعاً وإجاباتها قبل الموعد الأول.",
+    },
+  },
 };
 
 type I18nContextValue = {
@@ -372,15 +499,16 @@ const I18nContext = createContext<I18nContextValue | null>(null);
 const STORAGE_KEY = "zahir-locale";
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>("fr");
+  const [locale, setLocaleState] = useState<Locale>("it");
 
   useEffect(() => {
     const saved = window.localStorage.getItem(STORAGE_KEY) as Locale | null;
-    if (saved === "fr" || saved === "it") setLocaleState(saved);
+    if (saved === "it" || saved === "fr" || saved === "ar") setLocaleState(saved);
   }, []);
 
   useEffect(() => {
     document.documentElement.lang = locale;
+    document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
   }, [locale]);
 
   const setLocale = useCallback((next: Locale) => {
